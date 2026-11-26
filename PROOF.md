@@ -1,6 +1,6 @@
 # 宽四三角邻接棋盘与七连条铺砌：修正指标后的恒等式
 
-**署名：** Chain.Ren · 独立研究 · [proof-v1.0.0](https://github.com/Asakitan/oeis-a296550/releases/tag/proof-v1.0.0) · 2026-11-27（Australia/Sydney）
+**署名：** Chain.Ren · 独立研究 · [proof-v1.0.1](https://github.com/Asakitan/oeis-a296550/releases/tag/proof-v1.0.1) · 2026-11-27（Australia/Sydney）
 
 OpenAI Codex 实质参与了推导、写作和计算核证。
 
